@@ -15,9 +15,11 @@ Nos testes feitos , os resultados foram os seguintes:
 
 ## Uso da IA durante a atividade
 
-#Etapa 1 - Um produto
+# Etapa 1 - Um produto
 Pergunta feita à IA, o que entendi da resposta, o que decidi fazer e como conferi com as quantidades 2 e 3: (completar após a conversa e o teste).
-#Etapa 2 - Três produtos
+
+# Etapa 2 - Três produtos
 Pergunta feita à IA, o que entendi da resposta, o que decidi fazer e como conferi a soma e a contagem de reposições: (completar após a conversa e o teste).
-#Etapa 3 - Classe Produto
+
+# Etapa 3 - Classe Produto
 Pergunta feita à IA, o que entendi da resposta, o que decidi fazer e como conferi se o programa continuou funcionando: (completar após a conversa e o teste).
